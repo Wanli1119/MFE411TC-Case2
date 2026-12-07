@@ -1,0 +1,15 @@
+data/
+data_private/
+results_local/
+feature_map_PRIVATE.json
+*.joblib
+*.pkl
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+figures_local/
+curves.json
+
+.idea/

@@ -1,0 +1,13 @@
+test,inputs,rule,AP,reviewed,positives,found,missed,other_flags
+random,all,fixed_budget,0.939995587259495,128,140,121,19,7
+random,all,fixed_cutoff,0.939995587259495,132,140,124,16,8
+random,counts_only,fixed_budget,0.9186639167346345,128,140,117,23,11
+random,counts_only,fixed_cutoff,0.9186639167346345,121,140,112,28,9
+random,without_counts,fixed_budget,0.5145152534814108,128,140,76,64,52
+random,without_counts,fixed_cutoff,0.5145152534814108,67,140,34,106,33
+file_order,all,fixed_budget,0.9100919294534433,128,354,120,234,8
+file_order,all,fixed_cutoff,0.9100919294534433,470,354,329,25,141
+file_order,counts_only,fixed_budget,0.9784409655460575,128,354,128,226,0
+file_order,counts_only,fixed_cutoff,0.9784409655460575,478,354,335,19,143
+file_order,without_counts,fixed_budget,0.9445522245347313,128,354,128,226,0
+file_order,without_counts,fixed_cutoff,0.9445522245347313,1,354,1,353,0
